@@ -73,11 +73,7 @@
 					"attribute_class"	"mult_dmg"
 					"value"		"0.2"
 				}
-				"custom projectile model"
-				{
-					"attribute_class"	"custom_projectile_model"
-					"value"				"models/subplots/weapons/w_rocket_prp.mdl"
-				}
+				
 				
 				"hidden separator"		"1"		//anything below this will be hidden
 				
@@ -85,6 +81,11 @@
 				{
 					"attribute_class"	"mult_maxammo_primary"
 					"value" "3.0"
+				}
+				"custom projectile model"
+				{
+					"attribute_class"	"custom_projectile_model"
+					"value"				"models/subplots/weapons/w_rocket_prp.mdl"
 				}
 			}
 			"visuals"
@@ -115,14 +116,14 @@
 				"Engineer"		"secondary"
 				"Medic"			"secondary"
 				"Sniper"		"secondary"
-				"Spy"			"building"
+				"Spy"			"building"	//use sapper slot
 				"Civilian"		"secondary"
 			}
 			
 			"attach_to_hands"		"2"
 			"model_player"			"models/weapons/v_models/v_sandwich_heavy.mdl"
 			"model_world"			"models/weapons/w_models/w_sandwich.mdl"
-			"anim_slot"				"melee"
+			"anim_slot"				"melee"	//sandvich uses ITEM0, most classes do not have this and Tpose, so use melee animations
 			"image_inventory"		"vgui/loadout/weapons/sandvich"
 			"mouse_pressed_sound"	"ui/item_sandwich_drop.wav"
 			"drop_sound"			"ui/item_sandwich_pickup.wav"
@@ -137,7 +138,6 @@
 			}
 			"attributes"
 			{
-				//"lunchbox add condition on eat"	{"attribute_class"		"lunchbox_addcond"		"value"		"54 10"}
 				"gesture speed increase"	{"attribute_class"		"mult_gesture_time"		"value"	".4"}
 				"voice pitch scale"	{"attribute_class"		"voice_pitch_scale"		"value"	".4"}
 			}
@@ -154,7 +154,7 @@
 			"item_description"			"Bhop"
 			"item_name_color"            "255 128 32"
 		
-			"item_class"				"tf_weapon_shovel"	//tf_weapon_shovel has multiclass behavior
+			"item_class"				"tf_weapon_shovel"	//tf_weapon_shovel has some multiclass behavior
 			"item_slot"					"melee"
 			"used_by_classes"	
 			{
@@ -171,17 +171,17 @@
 			}
 			"show_in_armoury"	"1"
 			
-			"item_iconname"				"pomson"	//the killicon in the killfeed, can use ones from live tf2 but tf2c uses vector images for their killicons
-			"image_inventory"			"backpack/weapons/w_models/w_bat"	//the image used for the loadout screen, you can also use image_inventory_w/image_inventory_h if the image is too small
+			"item_iconname"				"pomson"
+			"image_inventory"			"backpack/weapons/w_models/w_bat"
 			
-			"mouse_pressed_sound"		"ui/item_medium_gun_pickup.wav" //sound made when clicking on the item in the equip screen
-			"drop_sound"				"ui/item_heavy_gun_drop.wav" //sound made when clicking on the item in the loadout screen
+			"mouse_pressed_sound"		"ui/item_medium_gun_pickup.wav"
+			"drop_sound"				"ui/item_heavy_gun_drop.wav"
 			
-			"model_player"				"models/weapons/v_models/v_knife_spy.mdl"	//model used for viewmodels which are seperate from world models (theres also c_models, but are not supported by civilian)
+			"model_player"				"models/weapons/v_models/v_knife_spy.mdl"
 			"model_world"				""
-			"attach_to_hands"			"2"	//from what i can tell, 2 means v_model, 1 means c_model, 0 is like shields???
+			"attach_to_hands"			"2"
 			
-			"model_player_per_class"	//here you can set the v_model per class, notably used on the shotguns
+			"model_player_per_class"
 			{
 				"scout"		"models/weapons/v_models/v_bat_scout.mdl"
 				"soldier"	"models/weapons/v_models/v_shovel_soldier.mdl"
@@ -190,21 +190,19 @@
 				"heavy"		"models/weapons/v_models/v_fist_heavy.mdl"
 				"engineer"	"models/weapons/v_models/v_wrench_engineer.mdl"
 				"medic"		"models/weapons/v_models/v_bonesaw_medic.mdl"
+				"sniper"	"models/weapons/v_models/v_machete_sniper.mdl"
 				"spy"		"models/weapons/v_models/v_knife_spy.mdl"
 				"civilian"	"models/weapons/v_models/v_speedcane_civilian.mdl" 
 			}
 			"static_attrs"
 			{
-				"min_viewmodel_offset"	"8 0 -12"
+				"min_viewmodel_offset"	"8 0 -8"
 			}
 			"attributes"
 			{
 				"auto jumping"	{"attribute_class"		"auto_jumping"		"value"		"1"}
 				"duck jumping"	{"attribute_class"		"duck_jumping"		"value"	"1"}
-				//"move speed bonus"	{"attribute_class"		"mult_player_movespeed"		"value"	"3.33"}
-				//"gravity mod active increased"	{"attribute_class"	"gravity_mod_active"	"value"				".59"}
 				//"override footstep sound set"	{"attribute_class"	"override_footstep_sound_set"	"value"	"9"}
-				//"increased air control"	{"attribute_class"		"mod_air_control"		"value"	"10"}
 			}
 		}
 		"64503"		//DECONSTRUCTOR
@@ -243,13 +241,9 @@
 				"deconstructor explain"	"1"
 				"hidden separator"		"1"
 				"gesture speed increase"	{"attribute_class"		"mult_gesture_time"		"value"	"5"}
-				//"voice pitch scale"	{"attribute_class"		"voice_pitch_scale"		"value"	"1.5"}
 				"Construction rate decreased"	{"attribute_class"	"mult_construction_value"	"value" "-1.75"}
 				"Repair rate decreased"	{"attribute_class"	"mult_repair_value"		"value"	"-.05"}
 				"upgrade rate decrease"	{"attribute_class"		"upgrade_rate_mod"		"value"	"-.2"}
-				//"engy sentry turn rate penalty"	{"attribute_class"	"mult_sentry_turnrate"		"value"	".2"}
-				//"engy sentry fire rate increased"	{"attribute_class"		"mult_sentry_firerate"		"value"	"5"}
-				//"engy sentry radius increased"	{"attribute_class"		"mult_sentry_range"		"value"	"4"}
 				
 			}
 			"visuals"
@@ -269,7 +263,7 @@
 			
 			"item_class"	"tf_weapon_pep_brawler_blaster"
 			"item_slot"	"primary"
-			"used_by_classes"	{ "scout"	"1"	}
+			"used_by_classes"	{ "scout"	"1"	} //you can omit this to prevent people from equipping it
 			"attach_to_hands"	"2"
 			"model_player"		"models/d64/weapons/boomstick.mdl"
 			"model_world"		"models/d64/weapons/boomstick_world.mdl"
@@ -278,7 +272,7 @@
 			"drop_sound"			"ui/item_heavy_gun_drop.wav"
 			"static_attrs"
 			{
-				"min_viewmodel_offset"	"10 0 -11"
+				"min_viewmodel_offset"	"10 0 -6"
 			}
 			"attributes"
 			{

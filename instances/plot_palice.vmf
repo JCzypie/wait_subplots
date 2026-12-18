@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8872"
-	"mapversion" "30"
+	"mapversion" "35"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -89,7 +89,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "30"
+	"mapversion" "35"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -1161,242 +1161,6 @@ world
 	}
 	solid
 	{
-		"id" "10"
-		side
-		{
-			"id" "640"
-			"plane" "(256 192 64) (768 192 64) (768 128 64)"
-			vertices_plus
-			{
-				"v" "256 192 64"
-				"v" "768 192 64"
-				"v" "768 128 64"
-				"v" "256 128 64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "639"
-			"plane" "(256 128 -16) (768 128 -16) (768 192 -16)"
-			vertices_plus
-			{
-				"v" "256 128 -16"
-				"v" "768 128 -16"
-				"v" "768 192 -16"
-				"v" "256 192 -16"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "638"
-			"plane" "(256 192 64) (256 128 64) (256 128 -16)"
-			vertices_plus
-			{
-				"v" "256 192 64"
-				"v" "256 128 64"
-				"v" "256 128 -16"
-				"v" "256 192 -16"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "637"
-			"plane" "(768 192 -16) (768 128 -16) (768 128 64)"
-			vertices_plus
-			{
-				"v" "768 192 -16"
-				"v" "768 128 -16"
-				"v" "768 128 64"
-				"v" "768 192 64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "636"
-			"plane" "(768 192 64) (256 192 64) (256 192 -16)"
-			vertices_plus
-			{
-				"v" "768 192 64"
-				"v" "256 192 64"
-				"v" "256 192 -16"
-				"v" "768 192 -16"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "635"
-			"plane" "(768 128 -16) (256 128 -16) (256 128 64)"
-			vertices_plus
-			{
-				"v" "768 128 -16"
-				"v" "256 128 -16"
-				"v" "256 128 64"
-				"v" "768 128 64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "0 118 207"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	solid
-	{
-		"id" "11"
-		side
-		{
-			"id" "646"
-			"plane" "(256 224 64) (768 224 64) (768 192 64)"
-			vertices_plus
-			{
-				"v" "256 224 64"
-				"v" "768 224 64"
-				"v" "768 192 64"
-				"v" "256 192 64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "645"
-			"plane" "(256 192 32) (768 192 32) (768 224 32)"
-			vertices_plus
-			{
-				"v" "256 192 32"
-				"v" "768 192 32"
-				"v" "768 224 32"
-				"v" "256 224 32"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "644"
-			"plane" "(256 224 64) (256 192 64) (256 192 32)"
-			vertices_plus
-			{
-				"v" "256 224 64"
-				"v" "256 192 64"
-				"v" "256 192 32"
-				"v" "256 224 32"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "643"
-			"plane" "(768 224 32) (768 192 32) (768 192 64)"
-			vertices_plus
-			{
-				"v" "768 224 32"
-				"v" "768 192 32"
-				"v" "768 192 64"
-				"v" "768 224 64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "642"
-			"plane" "(768 224 64) (256 224 64) (256 224 32)"
-			vertices_plus
-			{
-				"v" "768 224 64"
-				"v" "256 224 64"
-				"v" "256 224 32"
-				"v" "768 224 32"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "641"
-			"plane" "(768 192 32) (256 192 32) (256 192 64)"
-			vertices_plus
-			{
-				"v" "768 192 32"
-				"v" "256 192 32"
-				"v" "256 192 64"
-				"v" "768 192 64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "0 234 107"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	solid
-	{
 		"id" "12"
 		side
 		{
@@ -1519,13 +1283,13 @@ world
 		side
 		{
 			"id" "658"
-			"plane" "(256 608 64) (288 608 64) (288 224 64)"
+			"plane" "(256 608 64) (288 608 64) (288 160 64)"
 			vertices_plus
 			{
 				"v" "256 608 64"
 				"v" "288 608 64"
-				"v" "288 224 64"
-				"v" "256 224 64"
+				"v" "288 160 64"
+				"v" "256 160 64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
 			"uaxis" "[0 1 0 0] 0.25"
@@ -1537,11 +1301,11 @@ world
 		side
 		{
 			"id" "657"
-			"plane" "(256 224 32) (288 224 32) (288 608 32)"
+			"plane" "(256 160 32) (288 160 32) (288 608 32)"
 			vertices_plus
 			{
-				"v" "256 224 32"
-				"v" "288 224 32"
+				"v" "256 160 32"
+				"v" "288 160 32"
 				"v" "288 608 32"
 				"v" "256 608 32"
 			}
@@ -1555,12 +1319,12 @@ world
 		side
 		{
 			"id" "656"
-			"plane" "(256 608 64) (256 224 64) (256 224 32)"
+			"plane" "(256 608 64) (256 160 64) (256 160 32)"
 			vertices_plus
 			{
 				"v" "256 608 64"
-				"v" "256 224 64"
-				"v" "256 224 32"
+				"v" "256 160 64"
+				"v" "256 160 32"
 				"v" "256 608 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
@@ -1573,12 +1337,12 @@ world
 		side
 		{
 			"id" "655"
-			"plane" "(288 608 32) (288 224 32) (288 224 64)"
+			"plane" "(288 608 32) (288 160 32) (288 160 64)"
 			vertices_plus
 			{
 				"v" "288 608 32"
-				"v" "288 224 32"
-				"v" "288 224 64"
+				"v" "288 160 32"
+				"v" "288 160 64"
 				"v" "288 608 64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
@@ -1609,13 +1373,13 @@ world
 		side
 		{
 			"id" "653"
-			"plane" "(288 224 32) (256 224 32) (256 224 64)"
+			"plane" "(288 160 32) (256 160 32) (256 160 64)"
 			vertices_plus
 			{
-				"v" "288 224 32"
-				"v" "256 224 32"
-				"v" "256 224 64"
-				"v" "288 224 64"
+				"v" "288 160 32"
+				"v" "256 160 32"
+				"v" "256 160 64"
+				"v" "288 160 64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -1637,13 +1401,13 @@ world
 		side
 		{
 			"id" "664"
-			"plane" "(736 608 64) (768 608 64) (768 224 64)"
+			"plane" "(736 608 64) (768 608 64) (768 160 64)"
 			vertices_plus
 			{
 				"v" "736 608 64"
 				"v" "768 608 64"
-				"v" "768 224 64"
-				"v" "736 224 64"
+				"v" "768 160 64"
+				"v" "736 160 64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
 			"uaxis" "[0 1 0 0] 0.25"
@@ -1655,11 +1419,11 @@ world
 		side
 		{
 			"id" "663"
-			"plane" "(736 224 32) (768 224 32) (768 608 32)"
+			"plane" "(736 160 32) (768 160 32) (768 608 32)"
 			vertices_plus
 			{
-				"v" "736 224 32"
-				"v" "768 224 32"
+				"v" "736 160 32"
+				"v" "768 160 32"
 				"v" "768 608 32"
 				"v" "736 608 32"
 			}
@@ -1673,12 +1437,12 @@ world
 		side
 		{
 			"id" "662"
-			"plane" "(736 608 64) (736 224 64) (736 224 32)"
+			"plane" "(736 608 64) (736 160 64) (736 160 32)"
 			vertices_plus
 			{
 				"v" "736 608 64"
-				"v" "736 224 64"
-				"v" "736 224 32"
+				"v" "736 160 64"
+				"v" "736 160 32"
 				"v" "736 608 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
@@ -1691,12 +1455,12 @@ world
 		side
 		{
 			"id" "661"
-			"plane" "(768 608 32) (768 224 32) (768 224 64)"
+			"plane" "(768 608 32) (768 160 32) (768 160 64)"
 			vertices_plus
 			{
 				"v" "768 608 32"
-				"v" "768 224 32"
-				"v" "768 224 64"
+				"v" "768 160 32"
+				"v" "768 160 64"
 				"v" "768 608 64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
@@ -1727,13 +1491,13 @@ world
 		side
 		{
 			"id" "659"
-			"plane" "(768 224 32) (736 224 32) (736 224 64)"
+			"plane" "(768 160 32) (736 160 32) (736 160 64)"
 			vertices_plus
 			{
-				"v" "768 224 32"
-				"v" "736 224 32"
-				"v" "736 224 64"
-				"v" "768 224 64"
+				"v" "768 160 32"
+				"v" "736 160 32"
+				"v" "736 160 64"
+				"v" "768 160 64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/EGYPT_BEAM_JC"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -3171,13 +2935,13 @@ world
 		side
 		{
 			"id" "736"
-			"plane" "(288 288 16) (736 288 16) (736 224 16)"
+			"plane" "(288 288 16) (736 288 16) (736 160 16)"
 			vertices_plus
 			{
 				"v" "288 288 16"
 				"v" "736 288 16"
-				"v" "736 224 16"
-				"v" "288 224 16"
+				"v" "736 160 16"
+				"v" "288 160 16"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -3189,11 +2953,11 @@ world
 		side
 		{
 			"id" "735"
-			"plane" "(288 224 -64) (736 224 -64) (736 288 -64)"
+			"plane" "(288 160 -64) (736 160 -64) (736 288 -64)"
 			vertices_plus
 			{
-				"v" "288 224 -64"
-				"v" "736 224 -64"
+				"v" "288 160 -64"
+				"v" "736 160 -64"
 				"v" "736 288 -64"
 				"v" "288 288 -64"
 			}
@@ -3207,12 +2971,12 @@ world
 		side
 		{
 			"id" "734"
-			"plane" "(288 288 16) (288 224 16) (288 224 -64)"
+			"plane" "(288 288 16) (288 160 16) (288 160 -64)"
 			vertices_plus
 			{
 				"v" "288 288 16"
-				"v" "288 224 16"
-				"v" "288 224 -64"
+				"v" "288 160 16"
+				"v" "288 160 -64"
 				"v" "288 288 -64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
@@ -3225,12 +2989,12 @@ world
 		side
 		{
 			"id" "733"
-			"plane" "(736 288 -64) (736 224 -64) (736 224 16)"
+			"plane" "(736 288 -64) (736 160 -64) (736 160 16)"
 			vertices_plus
 			{
 				"v" "736 288 -64"
-				"v" "736 224 -64"
-				"v" "736 224 16"
+				"v" "736 160 -64"
+				"v" "736 160 16"
 				"v" "736 288 16"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
@@ -3261,13 +3025,13 @@ world
 		side
 		{
 			"id" "731"
-			"plane" "(736 224 -64) (288 224 -64) (288 224 16)"
+			"plane" "(736 160 -64) (288 160 -64) (288 160 16)"
 			vertices_plus
 			{
-				"v" "736 224 -64"
-				"v" "288 224 -64"
-				"v" "288 224 16"
-				"v" "736 224 16"
+				"v" "736 160 -64"
+				"v" "288 160 -64"
+				"v" "288 160 16"
+				"v" "736 160 16"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -4941,13 +4705,13 @@ world
 		side
 		{
 			"id" "826"
-			"plane" "(256 608 32) (288 608 32) (288 224 32)"
+			"plane" "(256 608 32) (288 608 32) (288 160 32)"
 			vertices_plus
 			{
 				"v" "256 608 32"
 				"v" "288 608 32"
-				"v" "288 224 32"
-				"v" "256 224 32"
+				"v" "288 160 32"
+				"v" "256 160 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
 			"uaxis" "[0 1 0 0] 0.25"
@@ -4959,11 +4723,11 @@ world
 		side
 		{
 			"id" "825"
-			"plane" "(256 224 -64) (288 224 -64) (288 608 -64)"
+			"plane" "(256 160 -64) (288 160 -64) (288 608 -64)"
 			vertices_plus
 			{
-				"v" "256 224 -64"
-				"v" "288 224 -64"
+				"v" "256 160 -64"
+				"v" "288 160 -64"
 				"v" "288 608 -64"
 				"v" "256 608 -64"
 			}
@@ -4977,12 +4741,12 @@ world
 		side
 		{
 			"id" "824"
-			"plane" "(256 608 32) (256 224 32) (256 224 -64)"
+			"plane" "(256 608 32) (256 160 32) (256 160 -64)"
 			vertices_plus
 			{
 				"v" "256 608 32"
-				"v" "256 224 32"
-				"v" "256 224 -64"
+				"v" "256 160 32"
+				"v" "256 160 -64"
 				"v" "256 608 -64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
@@ -4995,12 +4759,12 @@ world
 		side
 		{
 			"id" "823"
-			"plane" "(288 608 -64) (288 224 -64) (288 224 32)"
+			"plane" "(288 608 -64) (288 160 -64) (288 160 32)"
 			vertices_plus
 			{
 				"v" "288 608 -64"
-				"v" "288 224 -64"
-				"v" "288 224 32"
+				"v" "288 160 -64"
+				"v" "288 160 32"
 				"v" "288 608 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
@@ -5031,13 +4795,13 @@ world
 		side
 		{
 			"id" "821"
-			"plane" "(288 224 -64) (256 224 -64) (256 224 32)"
+			"plane" "(288 160 -64) (256 160 -64) (256 160 32)"
 			vertices_plus
 			{
-				"v" "288 224 -64"
-				"v" "256 224 -64"
-				"v" "256 224 32"
-				"v" "288 224 32"
+				"v" "288 160 -64"
+				"v" "256 160 -64"
+				"v" "256 160 32"
+				"v" "288 160 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -5049,124 +4813,6 @@ world
 		editor
 		{
 			"color" "0 200 129"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	solid
-	{
-		"id" "42"
-		side
-		{
-			"id" "832"
-			"plane" "(256 224 32) (768 224 32) (768 192 32)"
-			vertices_plus
-			{
-				"v" "256 224 32"
-				"v" "768 224 32"
-				"v" "768 192 32"
-				"v" "256 192 32"
-			}
-			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "831"
-			"plane" "(256 192 -64) (768 192 -64) (768 224 -64)"
-			vertices_plus
-			{
-				"v" "256 192 -64"
-				"v" "768 192 -64"
-				"v" "768 224 -64"
-				"v" "256 224 -64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "830"
-			"plane" "(256 224 32) (256 192 32) (256 192 -64)"
-			vertices_plus
-			{
-				"v" "256 224 32"
-				"v" "256 192 32"
-				"v" "256 192 -64"
-				"v" "256 224 -64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "829"
-			"plane" "(768 224 -64) (768 192 -64) (768 192 32)"
-			vertices_plus
-			{
-				"v" "768 224 -64"
-				"v" "768 192 -64"
-				"v" "768 192 32"
-				"v" "768 224 32"
-			}
-			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "828"
-			"plane" "(768 224 32) (256 224 32) (256 224 -64)"
-			vertices_plus
-			{
-				"v" "768 224 32"
-				"v" "256 224 32"
-				"v" "256 224 -64"
-				"v" "768 224 -64"
-			}
-			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "827"
-			"plane" "(768 192 -64) (256 192 -64) (256 192 32)"
-			vertices_plus
-			{
-				"v" "768 192 -64"
-				"v" "256 192 -64"
-				"v" "256 192 32"
-				"v" "768 192 32"
-			}
-			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "0 234 107"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -5295,13 +4941,13 @@ world
 		side
 		{
 			"id" "844"
-			"plane" "(736 608 32) (768 608 32) (768 224 32)"
+			"plane" "(736 608 32) (768 608 32) (768 160 32)"
 			vertices_plus
 			{
 				"v" "736 608 32"
 				"v" "768 608 32"
-				"v" "768 224 32"
-				"v" "736 224 32"
+				"v" "768 160 32"
+				"v" "736 160 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
 			"uaxis" "[0 1 0 0] 0.25"
@@ -5313,11 +4959,11 @@ world
 		side
 		{
 			"id" "843"
-			"plane" "(736 224 -64) (768 224 -64) (768 608 -64)"
+			"plane" "(736 160 -64) (768 160 -64) (768 608 -64)"
 			vertices_plus
 			{
-				"v" "736 224 -64"
-				"v" "768 224 -64"
+				"v" "736 160 -64"
+				"v" "768 160 -64"
 				"v" "768 608 -64"
 				"v" "736 608 -64"
 			}
@@ -5331,12 +4977,12 @@ world
 		side
 		{
 			"id" "842"
-			"plane" "(736 608 32) (736 224 32) (736 224 -64)"
+			"plane" "(736 608 32) (736 160 32) (736 160 -64)"
 			vertices_plus
 			{
 				"v" "736 608 32"
-				"v" "736 224 32"
-				"v" "736 224 -64"
+				"v" "736 160 32"
+				"v" "736 160 -64"
 				"v" "736 608 -64"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
@@ -5349,12 +4995,12 @@ world
 		side
 		{
 			"id" "841"
-			"plane" "(768 608 -64) (768 224 -64) (768 224 32)"
+			"plane" "(768 608 -64) (768 160 -64) (768 160 32)"
 			vertices_plus
 			{
 				"v" "768 608 -64"
-				"v" "768 224 -64"
-				"v" "768 224 32"
+				"v" "768 160 -64"
+				"v" "768 160 32"
 				"v" "768 608 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
@@ -5385,13 +5031,13 @@ world
 		side
 		{
 			"id" "839"
-			"plane" "(768 224 -64) (736 224 -64) (736 224 32)"
+			"plane" "(768 160 -64) (736 160 -64) (736 160 32)"
 			vertices_plus
 			{
-				"v" "768 224 -64"
-				"v" "736 224 -64"
-				"v" "736 224 32"
-				"v" "768 224 32"
+				"v" "768 160 -64"
+				"v" "736 160 -64"
+				"v" "736 160 32"
+				"v" "768 160 32"
 			}
 			"material" "SUBPLOTS/JCZYPIE/FLAT_WALL_JC"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -8241,124 +7887,6 @@ world
 	}
 	solid
 	{
-		"id" "67"
-		side
-		{
-			"id" "1262"
-			"plane" "(288 608 56) (736 608 56) (736 224 56)"
-			vertices_plus
-			{
-				"v" "288 608 56"
-				"v" "736 608 56"
-				"v" "736 224 56"
-				"v" "288 224 56"
-			}
-			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "1261"
-			"plane" "(288 224 -96) (736 224 -96) (736 608 -96)"
-			vertices_plus
-			{
-				"v" "288 224 -96"
-				"v" "736 224 -96"
-				"v" "736 608 -96"
-				"v" "288 608 -96"
-			}
-			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "1260"
-			"plane" "(288 608 56) (288 224 56) (288 224 -96)"
-			vertices_plus
-			{
-				"v" "288 608 56"
-				"v" "288 224 56"
-				"v" "288 224 -96"
-				"v" "288 608 -96"
-			}
-			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "1259"
-			"plane" "(736 608 -96) (736 224 -96) (736 224 56)"
-			vertices_plus
-			{
-				"v" "736 608 -96"
-				"v" "736 224 -96"
-				"v" "736 224 56"
-				"v" "736 608 56"
-			}
-			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "1258"
-			"plane" "(736 608 56) (288 608 56) (288 608 -96)"
-			vertices_plus
-			{
-				"v" "736 608 56"
-				"v" "288 608 56"
-				"v" "288 608 -96"
-				"v" "736 608 -96"
-			}
-			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "1257"
-			"plane" "(736 224 -96) (288 224 -96) (288 224 56)"
-			vertices_plus
-			{
-				"v" "736 224 -96"
-				"v" "288 224 -96"
-				"v" "288 224 56"
-				"v" "736 224 56"
-			}
-			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "0 117 134"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	solid
-	{
 		"id" "69"
 		side
 		{
@@ -9543,6 +9071,242 @@ world
 		{
 			"color" "166 171 0"
 			"groupid" "227"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "10"
+		side
+		{
+			"id" "1268"
+			"plane" "(256 160 64) (768 160 64) (768 128 64)"
+			vertices_plus
+			{
+				"v" "256 160 64"
+				"v" "768 160 64"
+				"v" "768 128 64"
+				"v" "256 128 64"
+			}
+			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1267"
+			"plane" "(256 128 -16) (768 128 -16) (768 160 -16)"
+			vertices_plus
+			{
+				"v" "256 128 -16"
+				"v" "768 128 -16"
+				"v" "768 160 -16"
+				"v" "256 160 -16"
+			}
+			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1266"
+			"plane" "(256 160 64) (256 128 64) (256 128 -16)"
+			vertices_plus
+			{
+				"v" "256 160 64"
+				"v" "256 128 64"
+				"v" "256 128 -16"
+				"v" "256 160 -16"
+			}
+			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1265"
+			"plane" "(768 160 -16) (768 128 -16) (768 128 64)"
+			vertices_plus
+			{
+				"v" "768 160 -16"
+				"v" "768 128 -16"
+				"v" "768 128 64"
+				"v" "768 160 64"
+			}
+			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1264"
+			"plane" "(768 160 64) (256 160 64) (256 160 -16)"
+			vertices_plus
+			{
+				"v" "768 160 64"
+				"v" "256 160 64"
+				"v" "256 160 -16"
+				"v" "768 160 -16"
+			}
+			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1263"
+			"plane" "(768 128 -16) (256 128 -16) (256 128 64)"
+			vertices_plus
+			{
+				"v" "768 128 -16"
+				"v" "256 128 -16"
+				"v" "256 128 64"
+				"v" "768 128 64"
+			}
+			"material" "SUBPLOTS/JCZYPIE/EGYPT_BRICK_JC"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 118 207"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "67"
+		side
+		{
+			"id" "1280"
+			"plane" "(288 608 56) (736 608 56) (736 160 56)"
+			vertices_plus
+			{
+				"v" "288 608 56"
+				"v" "736 608 56"
+				"v" "736 160 56"
+				"v" "288 160 56"
+			}
+			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1279"
+			"plane" "(288 160 -96) (736 160 -96) (736 608 -96)"
+			vertices_plus
+			{
+				"v" "288 160 -96"
+				"v" "736 160 -96"
+				"v" "736 608 -96"
+				"v" "288 608 -96"
+			}
+			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1278"
+			"plane" "(288 608 56) (288 160 56) (288 160 -96)"
+			vertices_plus
+			{
+				"v" "288 608 56"
+				"v" "288 160 56"
+				"v" "288 160 -96"
+				"v" "288 608 -96"
+			}
+			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1277"
+			"plane" "(736 608 -96) (736 160 -96) (736 160 56)"
+			vertices_plus
+			{
+				"v" "736 608 -96"
+				"v" "736 160 -96"
+				"v" "736 160 56"
+				"v" "736 608 56"
+			}
+			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1276"
+			"plane" "(736 608 56) (288 608 56) (288 608 -96)"
+			vertices_plus
+			{
+				"v" "736 608 56"
+				"v" "288 608 56"
+				"v" "288 608 -96"
+				"v" "736 608 -96"
+			}
+			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1275"
+			"plane" "(736 160 -96) (288 160 -96) (288 160 56)"
+			vertices_plus
+			{
+				"v" "736 160 -96"
+				"v" "288 160 -96"
+				"v" "288 160 56"
+				"v" "736 160 56"
+			}
+			"material" "SUBPLOTS/JCZYPIE/WATER_PALICE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 117 134"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11127,19 +10891,20 @@ entity
 	"renderamt" "100"
 	"rendercolor" "255 255 255"
 	"spawnflags" "3"
+	"targetname" "paliceSnow"
 	solid
 	{
 		"id" "182"
 		side
 		{
 			"id" "1078"
-			"plane" "(128 896 1024) (896 896 1024) (896 128 1024)"
+			"plane" "(128 896 448) (896 896 448) (896 128 448)"
 			vertices_plus
 			{
-				"v" "128 896 1024"
-				"v" "896 896 1024"
-				"v" "896 128 1024"
-				"v" "128 128 1024"
+				"v" "128 896 448"
+				"v" "896 896 448"
+				"v" "896 128 448"
+				"v" "128 128 448"
 			}
 			"material" "TOOLS/TOOLSTRIGGER"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -11169,11 +10934,11 @@ entity
 		side
 		{
 			"id" "1076"
-			"plane" "(128 896 1024) (128 128 1024) (128 128 384)"
+			"plane" "(128 896 448) (128 128 448) (128 128 384)"
 			vertices_plus
 			{
-				"v" "128 896 1024"
-				"v" "128 128 1024"
+				"v" "128 896 448"
+				"v" "128 128 448"
 				"v" "128 128 384"
 				"v" "128 896 384"
 			}
@@ -11187,13 +10952,13 @@ entity
 		side
 		{
 			"id" "1075"
-			"plane" "(896 896 384) (896 128 384) (896 128 1024)"
+			"plane" "(896 896 384) (896 128 384) (896 128 448)"
 			vertices_plus
 			{
 				"v" "896 896 384"
 				"v" "896 128 384"
-				"v" "896 128 1024"
-				"v" "896 896 1024"
+				"v" "896 128 448"
+				"v" "896 896 448"
 			}
 			"material" "TOOLS/TOOLSTRIGGER"
 			"uaxis" "[0 1 0 0] 0.25"
@@ -11205,11 +10970,11 @@ entity
 		side
 		{
 			"id" "1074"
-			"plane" "(896 896 1024) (128 896 1024) (128 896 384)"
+			"plane" "(896 896 448) (128 896 448) (128 896 384)"
 			vertices_plus
 			{
-				"v" "896 896 1024"
-				"v" "128 896 1024"
+				"v" "896 896 448"
+				"v" "128 896 448"
 				"v" "128 896 384"
 				"v" "896 896 384"
 			}
@@ -11223,13 +10988,13 @@ entity
 		side
 		{
 			"id" "1073"
-			"plane" "(896 128 384) (128 128 384) (128 128 1024)"
+			"plane" "(896 128 384) (128 128 384) (128 128 448)"
 			vertices_plus
 			{
 				"v" "896 128 384"
 				"v" "128 128 384"
-				"v" "128 128 1024"
-				"v" "896 128 1024"
+				"v" "128 128 448"
+				"v" "896 128 448"
 			}
 			"material" "TOOLS/TOOLSTRIGGER"
 			"uaxis" "[1 0 0 0] 0.25"
@@ -13445,6 +13210,147 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1168"
+	"classname" "trigger_hurt"
+	"damage" "-4"
+	"damagecap" "20"
+	"damagemodel" "0"
+	"damageor" "0"
+	"damagepresets" "0"
+	"damagetype" "0"
+	"hurtrate" "0.15"
+	"nodmgforce" "0"
+	"origin" "512 384 -24"
+	"spawnflags" "1"
+	"StartDisabled" "0"
+	solid
+	{
+		"id" "1166"
+		side
+		{
+			"id" "1292"
+			"plane" "(288 608 48) (736 608 48) (736 160 48)"
+			vertices_plus
+			{
+				"v" "288 608 48"
+				"v" "736 608 48"
+				"v" "736 160 48"
+				"v" "288 160 48"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1291"
+			"plane" "(288 160 -96) (736 160 -96) (736 608 -96)"
+			vertices_plus
+			{
+				"v" "288 160 -96"
+				"v" "736 160 -96"
+				"v" "736 608 -96"
+				"v" "288 608 -96"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1290"
+			"plane" "(288 608 48) (288 160 48) (288 160 -96)"
+			vertices_plus
+			{
+				"v" "288 608 48"
+				"v" "288 160 48"
+				"v" "288 160 -96"
+				"v" "288 608 -96"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1289"
+			"plane" "(736 608 -96) (736 160 -96) (736 160 48)"
+			vertices_plus
+			{
+				"v" "736 608 -96"
+				"v" "736 160 -96"
+				"v" "736 160 48"
+				"v" "736 608 48"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1288"
+			"plane" "(736 608 48) (288 608 48) (288 608 -96)"
+			vertices_plus
+			{
+				"v" "736 608 48"
+				"v" "288 608 48"
+				"v" "288 608 -96"
+				"v" "736 608 -96"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1287"
+			"plane" "(736 160 -96) (288 160 -96) (288 160 48)"
+			vertices_plus
+			{
+				"v" "736 160 -96"
+				"v" "288 160 -96"
+				"v" "288 160 48"
+				"v" "736 160 48"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
 	}
 }
 cameras
