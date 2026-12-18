@@ -1,0 +1,28 @@
+LUX_LightmappedGeneric
+{
+	$basetexture "egypt/egypt_sand001"
+	$bumpmap "egypt/egypt_sand001_ssbump"
+	
+	$detail	"overlays/detail004"
+	$detailscale	1.2
+	$detailblendmode	0
+	$detailblendfactor	1.5
+	
+	$lightwarptexture	"subplots/JCzypie/lightwarp_snow"
+	
+	$surfaceprop	Sand
+	$ssbump 1
+	%keywords "tf, egypt"
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar	$bumpmap
+			animatedTextureFrameNumVar	$bumpframe
+			animatedTextureFrameRate	30
+		}
+		WaterLOD
+		{
+		}
+	}
+}

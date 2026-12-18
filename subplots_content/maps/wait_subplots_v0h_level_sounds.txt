@@ -1,0 +1,31 @@
+"Octopus.StepCommon"
+{
+	"soundlevel"	"SNDLVL_90dB"
+	"volume"	"1.0"
+	"pitch"			"100"
+	"wave"		"subplots/weapons/bhop.wav"
+}
+"Subplots.PianoFull"
+{
+	"soundlevel"	"SNDLVL_90dB"
+	"volume"	"1.0"
+	"pitch"			"100"
+	"rndwave"
+	{
+		"wave"		"subplots/piano/pianoA.wav"
+		"wave"		"subplots/piano/pianoB.wav"
+		"wave"		"subplots/piano/pianoC.wav"
+		"wave"		"subplots/piano/pianoD.wav"
+		"wave"		"subplots/piano/pianoE.wav"
+		"wave"		"subplots/piano/pianoF.wav"
+		"wave"		"subplots/piano/pianoAs.wav"
+		"wave"		"subplots/piano/piano2A.wav"
+		"wave"		"subplots/piano/piano2B.wav"
+		"wave"		"subplots/piano/piano2C.wav"
+		"wave"		"subplots/piano/piano2D.wav"
+		"wave"		"subplots/piano/piano2E.wav"
+		"wave"		"subplots/piano/piano2F.wav"
+		"wave"		"subplots/piano/piano2As.wav"
+		"wave"		"subplots/piano/piano3A.wav"
+	}
+}

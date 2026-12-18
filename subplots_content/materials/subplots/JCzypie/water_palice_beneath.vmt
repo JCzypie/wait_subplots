@@ -1,0 +1,33 @@
+LUX_Water
+{
+	$bumpmap	"water/tfwater001_normal"
+	
+	$refracttexture	"_rt_WaterRefraction"
+	$refractamount	.25
+	$refracttint	"[.28 .55 .42]"
+	
+	$reflecttexture	"_rt_WaterReflection"
+	$reflectamount	.5
+	$reflecttint	"[.28 .55 .42]"	
+	
+	$fogenable 1
+	$fogcolor "{27 67 80}"
+	$fogstart 10
+	$fogend 448
+
+	$abovewater	0
+	$surfaceprop	Water
+	%compilewater	1
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar	$bumpmap
+			animatedTextureFrameNumVar	$bumpframe
+			animatedTextureFrameRate	30
+		}
+		WaterLOD
+		{
+		}
+	}
+}

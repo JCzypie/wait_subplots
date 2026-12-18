@@ -1,0 +1,61 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"subplots/weapons/rocketlauncher_prp/w_rocketlauncher01_prp"
+	
+	"$phongdisablehalflambert" "1"
+	"$phong" "1"
+	//"$phongexponent" "20"
+	"$phongexponenttexture" "models\weapons\w_rocketlauncher\w_rocketlauncher_rimmask"
+	"$phongboost" "0.5"	
+	"$lightwarptexture" "models\lightwarps\weapon_lightwarp"
+	"$phongfresnelranges"	"[2.25 2.5 20]"
+	"$basemapalphaphongmask" "1"
+
+	"$glowcolor" "1"
+	"$speccolor" "1"
+
+	"$basephongexponent" "15"
+	"$basephongboost" "10"
+
+	// Rim lighting parameters
+	"$rimlight" "1"					
+	"$rimlightexponent" "4"		
+	"$rimlightboost" "2"
+	"$rimmask" "1"
+
+	// Cloaking
+	"$cloakPassEnabled" "1"
+
+    "Proxies"
+    {
+        "ConVarEx"
+        {
+             "ConVar" "tf2c_player_nohalflambert"
+              "0"
+                {
+                     "$PhongDisableHalfLambert"  "0"
+                }
+               "1"
+               {
+                   "$PhongDisableHalfLambert"  "1"
+               }
+        }
+		"invis"
+		{
+		}
+		"ModelGlowColor"
+		{
+			"resultVar" "$glowcolor"
+		}
+		"Equals"
+		{
+			"srcVar1"  "$glowcolor"
+			"resultVar" "$selfillumtint"
+		}
+		"Equals"
+		{
+			"srcVar1"  "$glowcolor"
+			"resultVar" "$color2"
+		}
+	}
+}

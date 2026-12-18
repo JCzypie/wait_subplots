@@ -1,0 +1,17 @@
+LUX_LightmappedGeneric
+{
+	$basetexture	"egypt\hyro_outdoors_01"
+	$bumpmap	"egypt\hyro_border_03_normal"
+	
+	$detail	"overlays/detail004"
+	$detailscale	2
+	$detailblendmode	0
+	$detailblendfactor	1.2
+	
+	$lightwarptexture	"subplots/JCzypie/lightwarp_snow"
+	
+	$surfaceprop	Concrete
+	$ssbump 1
+	%keywords "tf, egypt"
+
+}

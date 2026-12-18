@@ -1,0 +1,9 @@
+LUX_UnlitGeneric
+{
+	$basetexture	"subplots/skybox/skybox_night"
+	$envmap		"subplots/skybox/nighttime_cubemap"
+	$envmaptint	"[1 1 1]"
+	$nodecal	1
+	$nofog	1
+	%compilenochop	1
+}

@@ -1,0 +1,7 @@
+LUX_VertexLitGeneric
+{
+	$basetexture	"subplots/name_plaque_gold"
+	$bumpmap		"subplots/name_plaque_normalmap"
+	$envmap		"subplots/skybox/nighttime_cubemap"
+	$envmaptint	"[.76 .72 0]"
+}

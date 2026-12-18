@@ -1,0 +1,6 @@
+LUX_UnlitGeneric
+{
+	$basetexture	"subplots/names/jczypie"
+	$alphatest	1
+	$alphatestreference	1
+}

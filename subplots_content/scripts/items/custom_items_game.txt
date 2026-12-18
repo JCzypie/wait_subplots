@@ -1,0 +1,12 @@
+#base	"items_game.txt"	//load vanilla items_game.txt
+#base	"subplot_weapons.txt"	//load custom weapons
+#base	"subplot_attributes.txt"	//load custom attributes
+"subplots_base"
+{
+	"prefabs"
+	{
+	}
+	"items"
+	{
+	}
+}

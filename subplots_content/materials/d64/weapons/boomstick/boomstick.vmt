@@ -1,0 +1,34 @@
+LUX_VertexLitGeneric
+{
+	$basetexture	"d64/weapons/boomstick/boomstick"
+	
+	$phong	1
+	$phongexponent	80
+	$phongboost	3
+	$phongfresnelranges		"[.25 .75 5]"
+	
+	$lightwarptexture	"d64/lightwarp_model"
+	
+	$glowColor	1
+	$color2	"[.5 .5 .5]"
+	Proxies
+	{
+		invis
+		{
+		}
+		ModelGlowColor
+		{
+			resultVar	$glowColor
+		}
+		Equals
+		{
+			srcVar1	$glowColor
+			resultVar	$selfillumtint
+		}
+		Equals
+		{
+			srcVar1	$glowColor
+			resultVar	$color2
+		}
+	}
+}

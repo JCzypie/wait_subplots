@@ -1,0 +1,16 @@
+LUX_WorldVertexTransition
+{
+	$basetexture "nature/grass_07"
+	$bumpmap "nature/dirtground001_height-ssbump"
+	$surfaceprop Dirt
+	$ssbump 1
+
+	$basetexture2 "egypt/egypt_sand001"
+	$bumpmap2 "egypt/egypt_sand001_ssbump"
+	$surfaceprop2 Dirt
+
+	$blendmodulatetexture "nature/grass_blendmask"
+
+	// %tooltexture "egypt/egypt_blend_wavy_sand_to_grass001_tooltexture"
+	%keywords "tf, egypt"
+}

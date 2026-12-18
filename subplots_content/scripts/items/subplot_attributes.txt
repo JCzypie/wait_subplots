@@ -1,0 +1,33 @@
+"subplot_attributes"
+{
+	"attributes"
+	{
+		"64501"
+		{
+			"name"		"blast dmg to self decreased"
+			"attribute_class"		"blast_dmg_to_self"
+			"description_string"		"#Attrib_BlastDamageToSelf_Increased"
+			"description_format"		"value_is_percentage"
+			"hidden"		"0"
+			"effect_type"		"positive"
+			"stored_as_integer"		"0"
+		}
+		"64502"
+		{
+			"name"		"special dsp"
+			"attribute_class"		"special_dsp"
+			"description_format"		"value_is_additive"
+			"hidden"		"1"
+			"effect_type"		"positive"
+			"stored_as_integer"		"0"
+		}
+		"64503"
+		{
+			"name"		"deconstructor explain"
+			"attribute_class"		"minelayer_1"
+			"description_string"	"-25% damage penalty against concrete"
+			"description_format"	"value_is_additive"
+			"effect_type"		"negative"
+		}
+	}
+}

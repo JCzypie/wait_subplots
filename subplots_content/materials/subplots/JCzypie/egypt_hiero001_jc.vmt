@@ -1,0 +1,9 @@
+LUX_LightmappedGeneric
+{
+	$basetexture "egypt/egypt_marble_hiero001_diffuse"
+	$bumpmap "egypt/egypt_marble_hiero001_ssbump"
+	$surfaceprop Tile
+	$ssbump 1
+
+	%keywords "tf, egypt"
+}

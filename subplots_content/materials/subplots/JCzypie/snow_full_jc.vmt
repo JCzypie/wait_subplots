@@ -1,0 +1,16 @@
+LUX_LightmappedGeneric
+{
+	$basetexture "Nature/snow_full001"
+	$bumpmap "Nature/snow_full001_normal"
+	
+	$envmap "env_cubemap"
+	$envmaptint "[8 8 8]"
+	$envmaplightscale	1
+	$normalmapalphaenvmapmask	1
+	
+	$lightwarptexture	"subplots/JCzypie/lightwarp_snow"
+	
+	$surfaceprop	"snow"
+	$nodecal	1
+	%keywords	"tf"
+}

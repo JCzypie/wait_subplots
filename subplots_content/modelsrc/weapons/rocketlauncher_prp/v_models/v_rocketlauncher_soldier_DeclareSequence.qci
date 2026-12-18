@@ -1,0 +1,8 @@
+
+$declaresequence "ref"
+$declaresequence "idle"
+$declaresequence "fire"
+$declaresequence "draw"
+$declaresequence "reload_start"
+$declaresequence "reload_loop"
+$declaresequence "reload_finish"

@@ -1,0 +1,13 @@
+LUX_VertexLitGeneric
+{
+	$basetexture	"d64/models/gameplay/bomb"
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar	$basetexture
+			animatedTextureFrameNumVar	$frame
+			animatedTextureFrameRate	5
+		}
+	}
+}

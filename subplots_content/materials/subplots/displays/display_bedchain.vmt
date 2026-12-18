@@ -1,0 +1,14 @@
+LUX_UnlitGeneric
+{
+	$basetexture	"subplots/displays/display_bedchain"
+	$nodecal	1
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar	$basetexture
+			animatedTextureFrameNumVar	$frame
+			animatedTextureFrameRate	4
+		}
+	}
+}

@@ -1,0 +1,11 @@
+LUX_LightmappedGeneric
+{
+	$basetexture "egypt/egypt_spytech_tile001a"
+	$bumpmap "egypt/egypt_spytech_tile001a_ssbump"
+	$surfaceprop Tile
+	$ssbump 1
+
+	$detail "overlays/detail004"
+
+	%keywords "tf, egypt"
+}
